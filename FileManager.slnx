@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FileManager.Console/FileManager.Console.csproj" />
+    <Project Path="src/FileManager.Core/FileManager.Core.csproj" />
+    <Project Path="src/FileManager.Desktop/FileManager.Desktop.csproj" />
+    <Project Path="src/FileManager.Infrastructure/FileManager.Infrastructure.csproj" />
+  </Folder>
+</Solution>
