@@ -4,5 +4,6 @@
     <Project Path="src/FileManager.Core/FileManager.Core.csproj" />
     <Project Path="src/FileManager.Desktop/FileManager.Desktop.csproj" />
     <Project Path="src/FileManager.Infrastructure/FileManager.Infrastructure.csproj" />
+    <Project Path="src/FileManager.Server/FileManager.Server.csproj" />
   </Folder>
 </Solution>
